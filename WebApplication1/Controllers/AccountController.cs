@@ -21,7 +21,7 @@ namespace WebApplication1.Controllers
         private ApplicationUserManager _userManager;
         private IRepository<Customer> customerRepository;
 
-
+        //test UB git
         public AccountController( IRepository<Customer> customerRepository)
         {
             this.customerRepository = customerRepository;
